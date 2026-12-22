@@ -194,7 +194,7 @@ export default function CaseStudiesSection() {
           <div className="mt-8 grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
             {/* Left 6 Cols: Bold Stacked Foundry Headline */}
             <div className="lg:col-span-6">
-              <h3 className="font-display text-4xl font-black uppercase leading-[0.94] tracking-tight text-navy sm:text-5xl xl:text-[66px]">
+              <h3 className="font-display text-4xl font-black uppercase leading-[0.94] tracking-tight text-navy sm:text-5xl xl:text-[4.125rem]">
                 <span className="block">Trusted</span>
                 <span className="block">By</span>
                 <span className="block text-astro">Industry</span>

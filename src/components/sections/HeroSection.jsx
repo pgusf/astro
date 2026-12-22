@@ -31,7 +31,7 @@ export default function HeroSection() {
   const activeVid = HERO_BG_VIDEOS[videoIdx];
 
   return (
-    <section className="relative flex min-h-[580px] items-center overflow-hidden border-b-2 border-navy/15 bg-white lg:min-h-[640px]">
+    <section className="relative flex min-h-[36rem] items-center overflow-hidden border-b-2 border-navy/15 bg-white lg:min-h-[40rem]">
       {/* Centered & Scaled Right-Side Background Video Layer */}
       <div className="pointer-events-none absolute inset-y-0 right-0 flex w-full items-center justify-center overflow-hidden bg-white lg:w-[64%]">
         <video
@@ -67,7 +67,7 @@ export default function HeroSection() {
             </span>
           </div>
 
-          <h1 className="mt-5 font-display text-4xl font-extrabold uppercase leading-[0.98] tracking-tight text-navy sm:text-5xl xl:text-[62px]">
+          <h1 className="mt-5 font-display text-4xl font-extrabold uppercase leading-[0.98] tracking-tight text-navy sm:text-5xl xl:text-[3.875rem]">
             {lang === 'ES' ? (
               <>
                 CONCRETO
@@ -81,7 +81,7 @@ export default function HeroSection() {
             )}
           </h1>
 
-          <div className="mt-5 flex flex-wrap items-center gap-2.5 font-display text-xl font-extrabold uppercase tracking-wide sm:text-2xl xl:text-[28px]">
+          <div className="mt-5 flex flex-wrap items-center gap-2.5 font-display text-xl font-extrabold uppercase tracking-wide sm:text-2xl xl:text-[1.75rem]">
             <span className="bg-navy px-4 py-1.5 text-white">
               {lang === 'ES' ? 'PARA TODA' : 'BUILT FOR'}
             </span>

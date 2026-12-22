@@ -160,13 +160,13 @@ export default function Header() {
       </div>
 
       {/* Tier 3: Full-Width Main Foundry Navigation Bar */}
-      <div className="flex h-[84px] w-full items-center justify-between gap-6 px-4 sm:px-6 lg:px-10 xl:px-14">
+      <div className="flex h-[5.25rem] w-full items-center justify-between gap-6 px-4 sm:px-6 lg:px-10 xl:px-14">
         <div className="flex items-center gap-8 xl:gap-12">
           <Link to="/" className="group flex shrink-0 items-center">
             <img
               src="/images/astro-logo.png"
               alt="ASTRO — Engineered Precast Concrete"
-              className="h-14 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03] sm:h-[62px]"
+              className="h-14 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03] sm:h-[3.875rem]"
             />
           </Link>
 

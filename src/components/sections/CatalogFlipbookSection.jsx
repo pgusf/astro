@@ -207,7 +207,7 @@ export default function CatalogFlipbookSection() {
                   src={pageUrl(leftPage)}
                   alt={`ASTRO Catalog Page ${leftPage}`}
                   decoding="async"
-                  className="aspect-[11/8.5] w-full bg-white object-contain"
+                  className="aspect-[11/8.5] max-h-[68vh] w-full bg-white object-contain"
                 />
                 {rightPage && (
                   <div className="pointer-events-none absolute inset-y-0 right-0 w-10 bg-gradient-to-l from-black/15 via-black/5 to-transparent" />
@@ -226,7 +226,7 @@ export default function CatalogFlipbookSection() {
                     src={pageUrl(rightPage)}
                     alt={`ASTRO Catalog Page ${rightPage}`}
                     decoding="async"
-                    className="aspect-[11/8.5] w-full bg-white object-contain"
+                    className="aspect-[11/8.5] max-h-[68vh] w-full bg-white object-contain"
                   />
                   <div className="pointer-events-none absolute inset-y-0 left-0 w-8 bg-gradient-to-r from-black/12 to-transparent" />
                 </button>

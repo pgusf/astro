@@ -45,7 +45,7 @@ export default function FormworkVideosSection() {
             to={video.href}
             className="group flex flex-col justify-between overflow-hidden bg-white"
           >
-            <div className="relative h-[340px] w-full overflow-hidden bg-white sm:h-[410px] lg:h-[440px]">
+            <div className="relative aspect-[14/10] w-full overflow-hidden bg-white">
               <video
                 src={video.src}
                 autoPlay

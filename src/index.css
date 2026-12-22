@@ -22,6 +22,12 @@
     color: var(--color-navy);
   }
 
+  @media (min-width: 1680px) {
+    html {
+      font-size: clamp(16px, 0.92vw, 24px);
+    }
+  }
+
   h1, h2, h3, h4, .font-display {
     font-family: var(--font-display);
   }

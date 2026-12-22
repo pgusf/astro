@@ -68,7 +68,7 @@ export default function DivisionsGridSection() {
       <div ref={pinWrapperRef} className="relative h-[440vh]">
         <div
           className={`sticky top-0 flex h-screen flex-col justify-between overflow-hidden bg-gradient-to-br from-[#001833] via-navy-deep to-navy text-white transition-[padding] duration-300 ease-out ${
-            headerHidden ? 'pt-4 sm:pt-6' : 'pt-[148px] lg:pt-[156px]'
+            headerHidden ? 'pt-4 sm:pt-6' : 'pt-[9.25rem] lg:pt-[9.75rem]'
           }`}
         >
           {/* Subtle Blueprint Grid Overlay */}
@@ -120,7 +120,7 @@ export default function DivisionsGridSection() {
                     >
                       <span
                         aria-hidden="true"
-                        className="pointer-events-none absolute inset-0 flex select-none items-center justify-center font-display text-[88px] font-black uppercase leading-none tracking-tighter sm:text-[140px] xl:text-[190px]"
+                        className="pointer-events-none absolute inset-0 flex select-none items-center justify-center font-display text-[5.5rem] font-black uppercase leading-none tracking-tighter sm:text-[8.75rem] xl:text-[11.875rem]"
                         style={{
                           color: 'transparent',
                           WebkitTextStroke: '1.5px rgba(119, 212, 255, 0.24)',
@@ -141,7 +141,7 @@ export default function DivisionsGridSection() {
                         <img
                           src={sector.image}
                           alt={sector.title}
-                          className="h-52 w-72 object-contain sm:h-64 sm:w-[420px] lg:h-72 lg:w-[480px] xl:h-80 xl:w-[540px]"
+                          className="h-52 w-72 object-contain sm:h-64 sm:w-[26.25rem] lg:h-72 lg:w-[30rem] xl:h-80 xl:w-[33.75rem]"
                         />
                       </div>
                     </div>
